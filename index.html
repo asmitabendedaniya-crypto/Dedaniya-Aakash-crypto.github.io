@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dedaniya Aakash | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #ef4444;
+      --accent-soft: rgba(239, 68, 68, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.15);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px 20px 60px; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 18px; font-weight: 800; letter-spacing: 0.4px; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+
+    .hero { padding: 48px 0 36px; }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: #fca5a5;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 38px; line-height: 1.15; font-weight: 800; margin-bottom: 12px; }
+    .hero p { color: var(--muted); max-width: 680px; font-size: 16px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); background: var(--card); }
+
+    section { margin-top: 42px; }
+    h2 { font-size: 22px; font-weight: 800; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+    .status {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .status-live { background: var(--green-soft); color: var(--green); }
+    .status-running { background: var(--amber-soft); color: var(--amber); }
+    .card h3 { font-size: 18px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    .card ul { padding-left: 18px; font-size: 13.5px; color: #cbd5e1; margin-bottom: 14px; }
+    .card li { margin-bottom: 4px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #cbd5e1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .card-link {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #fca5a5;
+      text-decoration: none;
+    }
+    .skills-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-chip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 52px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: #fca5a5; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">Aakash<span>.dev</span></div>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/asmitabendedaniya-crypto" target="_blank">GitHub</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="pill">Open for Software / Mobile App Internship &amp; Fresher Roles</div>
+      <h1>Hi, I'm Dedaniya Aakash.</h1>
+      <p>
+        BCA Semester 6 student (2024–2027) at Ganpat University, Mehsana. I build practical web and cross-platform mobile applications with React Native, Expo, Firebase, PHP, and MySQL.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="resume.html">View / Print Resume</a>
+        <a class="btn btn-outline" href="https://github.com/asmitabendedaniya-crypto" target="_blank">GitHub Profile</a>
+        <a class="btn btn-outline" href="mailto:aakashdedaniya@gmail.com">Email Me</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <span class="status status-running">Running Project (In Progress)</span>
+          </div>
+          <h3>CampusHub v2 — Multi-College App</h3>
+          <p>
+            Cross-platform mobile app built for 14 Ganpat University institutes with real-time event discovery, role-based dashboards, and college-scoped admin controls.
+          </p>
+          <ul>
+            <li>Student, Organizer, College Admin &amp; Super Admin roles</li>
+            <li>Atomic Firestore seat registration &amp; cancellation</li>
+            <li>College-scoped duplicate enrollment &amp; organizer approvals</li>
+            <li>Custom Firestore Security Rules across 9 collections</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">React Native</span>
+            <span class="tag">Expo</span>
+            <span class="tag">Firebase Auth</span>
+            <span class="tag">Cloud Firestore</span>
+          </div>
+          <span class="card-link">Next modules: Flash Meetups, Team Finder, Group Chat</span>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="status status-live">Completed &amp; On GitHub</span>
+          </div>
+          <h3>CampusHub — Event Management Web App</h3>
+          <p>
+            Full-stack PHP &amp; MySQL college event portal supporting Student registrations, Organizer event CRUD, and Admin moderation.
+          </p>
+          <ul>
+            <li>Relational MySQL schema with foreign keys &amp; unique checks</li>
+            <li>Prepared SQL statements (MySQLi) for secure queries</li>
+            <li>Live remaining-seat tracking &amp; session auth</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">XAMPP</span>
+          </div>
+          <a class="card-link" href="https://github.com/asmitabendedaniya-crypto/campushub-php" target="_blank">
+            View Source on GitHub →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <h2>Education &amp; Certification</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <span class="status status-running">2024 – 2027</span>
+          </div>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>Semester 6 (Pursuing) • Ganpat University (AMPICS), Mehsana, Gujarat</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="status status-live">April 2025 • Grade B+</span>
+          </div>
+          <h3>Web Designer Using HTML and CSS</h3>
+          <p>Issued by Ganpat University (Skill India &amp; NSDC) • ID: CERT_2925348</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-wrap">
+        <div class="skill-chip">React Native</div>
+        <div class="skill-chip">Expo</div>
+        <div class="skill-chip">JavaScript (ES6+)</div>
+        <div class="skill-chip">Firebase Auth</div>
+        <div class="skill-chip">Cloud Firestore</div>
+        <div class="skill-chip">Firestore Security Rules</div>
+        <div class="skill-chip">PHP</div>
+        <div class="skill-chip">MySQL</div>
+        <div class="skill-chip">HTML5 &amp; CSS3</div>
+        <div class="skill-chip">Git &amp; GitHub</div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Mehsana, Gujarat • <a href="mailto:aakashdedaniya@gmail.com">aakashdedaniya@gmail.com</a> • <a href="tel:+919316137509">+91 93161 37509</a></span>
+      <a href="https://github.com/asmitabendedaniya-crypto" target="_blank">github.com/asmitabendedaniya-crypto</a>
+    </footer>
+  </div>
+</body>
+</html>

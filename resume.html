@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dedaniya Aakash — Fresher &amp; Internship Resume</title>
+  <style>
+    :root {
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #1d4ed8;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: #f3f4f6;
+      line-height: 1.46;
+      padding: 24px 12px;
+    }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 34px 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+    .print-bar {
+      max-width: 820px;
+      margin: 0 auto 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .print-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 11px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 25px;
+      letter-spacing: 0.3px;
+      font-weight: 800;
+    }
+    .role-line {
+      font-size: 13.8px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+    .contact {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+    .contact a { color: var(--accent); text-decoration: none; }
+    section { margin-bottom: 14px; }
+    h2 {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+    p, li { font-size: 12.8px; color: var(--text); }
+    ul { padding-left: 18px; margin-top: 4px; }
+    li { margin-bottom: 3px; }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-top: 5px;
+    }
+    .item-title { font-size: 13.5px; font-weight: 700; }
+    .item-meta { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .item-sub { font-size: 12.2px; color: var(--muted); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #92400e;
+      background: #fef3c7;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      row-gap: 4px;
+      font-size: 12.8px;
+    }
+    .skills-label { font-weight: 700; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .print-bar { display: none; }
+      .page { box-shadow: none; padding: 16px 22px; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <a href="index.html" style="color: #1d4ed8; text-decoration: none; font-weight: 600;">← Back to Portfolio</a>
+    <button class="print-btn" onclick="window.print()">Save / Print PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>Dedaniya Aakash</h1>
+      <div class="role-line">BCA Sem 6 Student • Software &amp; Mobile App Developer (Fresher / Internship)</div>
+      <div class="contact">
+        <span>Mehsana, Gujarat</span>
+        <span>•</span>
+        <a href="tel:+919316137509">+91 93161 37509</a>
+        <span>•</span>
+        <a href="mailto:aakashdedaniya@gmail.com">aakashdedaniya@gmail.com</a>
+        <span>•</span>
+        <a href="https://github.com/asmitabendedaniya-crypto" target="_blank">github.com/asmitabendedaniya-crypto</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p>
+        Motivated Semester 6 BCA student at Ganpat University seeking a Software Development or Mobile App Development Internship / Fresher opportunity. Experienced in building full-stack PHP &amp; MySQL web apps and cross-platform React Native (Expo) + Firebase mobile applications.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-label">Mobile &amp; Frontend:</div>
+        <div>React Native, Expo, JavaScript (ES6+), HTML5, CSS3</div>
+        <div class="skills-label">Backend &amp; Databases:</div>
+        <div>Firebase Authentication, Cloud Firestore, Firestore Security Rules, PHP (MySQLi), MySQL</div>
+        <div class="skills-label">Tools &amp; Platforms:</div>
+        <div>Git, GitHub, GitHub CLI, XAMPP, phpMyAdmin, VS Code</div>
+        <div class="skills-label">Core Concepts:</div>
+        <div>Role-Based Access Control (RBAC), Relational &amp; NoSQL Data Modeling, Atomic Transactions</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item-head">
+        <div>
+          <span class="item-title">CampusHub v2 — Multi-College Event Platform</span>
+          <span class="badge">Currently Building / Running</span>
+        </div>
+        <span class="item-meta">React Native • Expo • Firebase</span>
+      </div>
+      <div class="item-sub">Multi-Institute Campus Event &amp; Administration App (14 Ganpat University Institutes)</div>
+      <ul>
+        <li>Designed role-based workflows for <strong>Students, Organizers, College Admins, and Super Admins</strong> with dedicated dashboards and access permissions.</li>
+        <li>Implemented Firebase Auth (Student enrollment verification + Admin login mode) and real-time Cloud Firestore event feeds.</li>
+        <li>Built atomic <code>runTransaction</code> event registration &amp; cancellation to keep seat counts accurate under concurrent bookings.</li>
+        <li>Added college-scoped duplicate-enrollment review, organizer request approvals, student directories, and strict Firestore Security Rules.</li>
+        <li><em>Upcoming modules in progress:</em> Student Flash Meetups, Event Team Finder, and Real-Time Group Chats with Live Polls.</li>
+      </ul>
+
+      <div class="item-head" style="margin-top: 9px;">
+        <div>
+          <span class="item-title">CampusHub — College Event Management System</span>
+        </div>
+        <span class="item-meta">
+          <a href="https://github.com/asmitabendedaniya-crypto/campushub-php" target="_blank">GitHub Repo</a> • PHP • MySQL
+        </span>
+      </div>
+      <div class="item-sub">Web Application (XAMPP / Apache / MySQL)</div>
+      <ul>
+        <li>Built a 3-role web portal (<strong>Student, Organizer, Admin</strong>) with session-based authentication and role-protected dashboards.</li>
+        <li>Designed a normalized MySQL schema (<code>users</code>, <code>events</code>, <code>registrations</code>) using foreign keys and unique student-event constraints.</li>
+        <li>Implemented prepared SQL statements via MySQLi for event CRUD, live remaining-seat calculation, and user/event moderation.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item-head">
+        <span class="item-title">Bachelor of Computer Applications (BCA) — Semester 6 (Pursuing)</span>
+        <span class="item-meta">2024 – 2027</span>
+      </div>
+      <div class="item-sub">Ganpat University (AMPICS), Mehsana, Gujarat</div>
+      <ul>
+        <li>Relevant Coursework: Database Management Systems, Web Designing, Mobile Application Development, Software Engineering.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="item-head">
+        <span class="item-title">Web Designer Using HTML and CSS (Grade: B+)</span>
+        <span class="item-meta">April 2025</span>
+      </div>
+      <div class="item-sub">Ganpat University • Skill India &amp; NSDC (Certificate ID: CERT_2925348)</div>
+    </section>
+  </div>
+</body>
+</html>
